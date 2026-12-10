@@ -36,6 +36,9 @@ p{max-width:60ch}
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px;margin-top:40px}.steps figure{margin:0}.steps .ph{aspect-ratio:7/8}.steps figcaption{padding:16px 4px 0}.steps b{display:block;color:var(--v)}.steps span{font-size:15px;color:var(--g)}
 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}.split .t{padding:clamp(40px,6vw,96px) max(5vw,18px)}.split .im{aspect-ratio:4/5;height:100%}
 .ef .pair{display:flex;align-items:flex-end;gap:14px;padding:24px 24px 0 0}.ef .c{width:30%;flex:none}.ef .c div{aspect-ratio:3/4}.ef .c small{display:block;color:var(--l);font-size:14px;margin:8px 0 24px}.ef .o{flex:1;aspect-ratio:3/4}
+.cmp{position:relative;aspect-ratio:3/4;margin:24px 24px 24px 0;overflow:hidden;border-radius:4px;user-select:none;touch-action:pan-y}.cmp>img,.cb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.cb{position:absolute;inset:0;clip-path:inset(0 50% 0 0)}
+.hd{position:absolute;top:0;bottom:0;left:50%;width:4px;margin-left:-2px;background:#fff;pointer-events:none}.hd span{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:54px;height:54px;border-radius:50%;background:#fff;color:var(--v);display:grid;place-items:center;font-weight:900;font-size:22px;box-shadow:0 6px 18px #0005}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}.lb{position:absolute;bottom:14px;font-size:13px;background:#0007;color:#fff;padding:6px 12px;border-radius:999px;pointer-events:none}.lb.l{left:14px}.lb.r{right:14px}
 .ad figcaption{background:var(--v);color:#fff;padding:28px max(5vw,18px)}
 .en .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}.en .pst{box-shadow:0 30px 60px #0007;aspect-ratio:1063/1418}
 .li{border-top:1px solid #a8546e;padding:14px 0;display:grid;grid-template-columns:10em 1fr;gap:12px}.li b{color:#fff}.li span{color:var(--l);font-size:16px}
@@ -60,7 +63,7 @@ footer{background:var(--v);color:var(--l);font-size:15px;display:flex;justify-co
 <section class="band"><div class="wrap"><p class="k">A dinâmica</p><h2>Da foto ao pôster em poucos minutos</h2><div class="steps" id="steps"></div></div></section>
 
 <section class="split wine ef"><div class="t"><p class="k" style="color:var(--l)">O efeito</p><h2>A IA põe a pessoa dentro do quadro.</h2><p>Rosto, roupa e pose do visitante. Pincelada, textura e luz de uma pintura a óleo feita para ele.</p></div>
-<div class="pair"><div class="c"><div><img src="/retratosdocampo/img/chroma_h.jpg" alt="Foto no chroma"></div><small>A foto no chroma →</small></div><div class="o"><img src="/retratosdocampo/img/oleoman.jpg" alt="Retrato a óleo"></div></div></section>
+<div class="cmp" id="cmp"><img src="/retratosdocampo/img/oleoman.jpg" alt="Retrato a óleo"><div class="cb" id="cb"><img src="/retratosdocampo/img/chroma_alinhado.jpg" alt="Foto no chroma"></div><div class="hd" id="hd"><span>‹ ›</span></div><input type="range" min="0" max="100" value="50" id="rg" aria-label="Arraste para comparar foto e pintura"><b class="lb l">Foto no chroma</b><b class="lb r">Pintura a óleo</b></div></section>
 
 <figure class="ad" style="margin:0;background:#111"><img src="/retratosdocampo/img/adfam.jpg" alt="Antes e depois" style="height:auto"><figcaption><p class="k" style="color:var(--l)">Antes e depois</p><h2 style="font-size:clamp(24px,3vw,38px)">Qualquer formação vira obra. Até quatro pessoas no mesmo quadro.</h2></figcaption></figure>
 
@@ -89,6 +92,7 @@ footer{background:var(--v);color:var(--l);font-size:15px;display:flex;justify-co
 
 <script>{
 const im=(s,a)=>`<img src="/retratosdocampo/img/${s}.jpg" alt="${a}" loading="lazy">`,$=id=>document.getElementById(id);
+const rg=$('rg'),up=()=>{const v=rg.value;$('cb').style.clipPath=`inset(0 ${100-v}% 0 0)`;$('hd').style.left=v+'%'};rg.addEventListener('input',up);up();
 $('steps').innerHTML=[['chroma','Foto no chroma','Sozinho, em casal ou em família.'],['fundo','Escolha do fundo','O visitante escolhe o estilo no totem.'],['montagem','A IA monta a obra','Recorta e pinta, mantendo o rosto fiel.'],['p1','Pôster impresso','Assinado, numerado, pronto para levar.']].map(a=>`<figure><div class="ph">${im(a[0],a[1])}</div><figcaption><b>${a[1]}</b><span>${a[2]}</span></figcaption></figure>`).join('');
 $('li').innerHTML=[['Retrato pintado','Papel especial fosco, 30 × 40 cm, pronto para emoldurar.'],['Título e frase','Cada fundo tem nome e frase, como obra de galeria.'],['Assinatura','Nome, cidade e feira de quem posou.'],['No tubo Brevant','Sai enrolado no tubo da marca, fácil de levar pela feira.']].map(a=>`<div class="li"><b>${a[0]}</b><span>${a[1]}</span></div>`).join('');
 $('col').innerHTML=['p1','p2','p3','p4'].map(s=>`<div>${im(s,'Pôster da coleção')}</div>`).join('');
