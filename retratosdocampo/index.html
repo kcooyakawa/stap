@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Uma foto no chroma do estande vira um retrato pintado a óleo, impresso na hora e levado no tubo Brevant.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://stap-brevant.vercel.app/retratosdocampo/">
+<meta property="og:title" content="Retratos do Campo · Brevant"><meta property="og:description" content="Uma foto no chroma do estande vira um retrato pintado a óleo, impresso na hora e levado no tubo Brevant.">
+<meta property="og:image" content="https://stap-brevant.vercel.app/retratosdocampo/img/og.jpg"><meta name="twitter:card" content="summary_large_image">
+<title>Retratos do Campo · Brevant</title>
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@1,400;1,600&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:Gilroy;src:url(fonts/Gilroy-Medium.otf);font-weight:500}
+@font-face{font-family:Gilroy;src:url(fonts/Gilroy-Bold.otf);font-weight:700}
+@font-face{font-family:Gilroy;src:url(fonts/Gilroy-ExtraBold.otf);font-weight:800}
+@font-face{font-family:Gilroy;src:url(fonts/Gilroy-Black.otf);font-weight:900}
+:root{--v:#7A1E3A;--o:#E8731E;--cr:#F4EDE1;--d:#2A1A1F;--g:#6B5A55;--l:#F1D9C9}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--cr);color:var(--d);font:18px/1.55 Gilroy,Helvetica,Arial,sans-serif;font-weight:500;overflow-x:clip}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.k{font-size:15px;font-weight:800;color:var(--o);margin:0 0 12px}
+h1,h2{font-weight:900;line-height:.98;margin:0;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:clamp(34px,4.6vw,58px)}
+h2 em{font-family:'Crimson Text',serif;font-weight:600;letter-spacing:0}
+.band{padding:clamp(56px,7vw,110px) max(5vw,18px)}
+.wrap{max-width:1240px;margin:0 auto}
+p{max-width:60ch}
+.dark{background:var(--d);color:#fff}.wine{background:var(--v);color:#fff}
+.dark p,.wine p{color:var(--l)}
+.hero{background:var(--v);color:#fff;min-height:92vh;display:flex;flex-direction:column;justify-content:space-between}
+.logos{display:flex;align-items:center;gap:26px}.logos img{height:34px;width:auto}.logos .st{height:28px;padding-left:26px;border-left:1px solid #ffffff55}
+.hero h1{font-size:clamp(70px,12vw,176px);line-height:.86;margin-top:56px}
+.hero h1 em{font-family:'Crimson Text',serif;font-weight:600;color:#F7C9A6;display:block;letter-spacing:0}
+.hero .lead{font-size:clamp(19px,2vw,24px);color:var(--l);margin:26px 0 0}
+.dl{display:flex;align-items:center;gap:22px;flex-wrap:wrap;background:#fff;color:var(--v);border-radius:22px;padding:22px 26px;margin-top:44px;max-width:720px;box-shadow:0 30px 60px #0005}
+.dl a{display:inline-flex;align-items:center;gap:12px;background:var(--o);color:#fff;text-decoration:none;font-weight:900;font-size:22px;padding:20px 34px;border-radius:999px}
+.dl a:hover{background:#d4620f}.dl a:focus-visible{outline:3px solid var(--v);outline-offset:3px}
+.dl span{font-size:15px;color:var(--g)}.dl b{display:block;color:var(--v);font-size:18px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px;margin-top:40px}.steps figure{margin:0}.steps .ph{aspect-ratio:7/8}.steps figcaption{padding:16px 4px 0}.steps b{display:block;color:var(--v)}.steps span{font-size:15px;color:var(--g)}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}.split .t{padding:clamp(40px,6vw,96px) max(5vw,18px)}.split .im{aspect-ratio:4/5;height:100%}
+.ef .pair{display:flex;align-items:flex-end;gap:14px;padding:24px 24px 0 0}.ef .c{width:30%;flex:none}.ef .c div{aspect-ratio:3/4}.ef .c small{display:block;color:var(--l);font-size:14px;margin:8px 0 24px}.ef .o{flex:1;aspect-ratio:3/4}
+.ad figcaption{background:var(--v);color:#fff;padding:28px max(5vw,18px)}
+.en .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}.en .pst{box-shadow:0 30px 60px #0007;aspect-ratio:1063/1418}
+.li{border-top:1px solid #a8546e;padding:14px 0;display:grid;grid-template-columns:10em 1fr;gap:12px}.li b{color:#fff}.li span{color:var(--l);font-size:16px}
+.col4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,2vw,28px);margin-top:36px}.col4 div{aspect-ratio:1063/1418;box-shadow:0 14px 30px #5a3a3040}
+.bd .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}.bd .sq{aspect-ratio:1;box-shadow:0 30px 60px #0007}
+.st2 .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:start}.st2 .big{aspect-ratio:3/4}
+.mini{display:flex;gap:14px;margin-top:14px}.mini figure{margin:0;width:40%}.mini div{aspect-ratio:3/4}.mini figcaption{font-size:14px;font-weight:700;color:var(--g);padding-top:6px}
+.thumbs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-top:14px}.thumbs div{aspect-ratio:3/4}
+.sg{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:32px}.sg figure{margin:0}.sg div{aspect-ratio:3/4}.sg figcaption{font-size:14px;font-weight:700;color:var(--v);padding-top:8px}
+footer{background:var(--v);color:var(--l);font-size:15px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}footer img{height:26px;width:auto}
+@media(max-width:780px){.steps,.col4,.sg{grid-template-columns:repeat(2,minmax(0,1fr))}.split,.en .wrap,.bd .wrap,.st2 .wrap{grid-template-columns:1fr}.li{grid-template-columns:1fr}.dl a{font-size:19px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+
+<header class="band hero"><div class="wrap" style="width:100%">
+<div class="logos"><img src="img/logo_brevant_branco.svg" alt="Brevant Sementes"><img class="st" src="img/stap_feelings_branco.png" alt="Stap Feelings"></div>
+<h1>Retratos<br>do <em>Campo</em></h1>
+<p class="lead">Ativação Brevant · Feiras Agro 2027. Cada visitante sai do estande com uma obra de arte de si mesmo.</p>
+<div class="dl"><a href="Brevant_Retratos_do_Campo.pptx" download>↓ Baixar apresentação</a><span><b>PowerPoint · 14 slides</b>Dinâmica, entrega, backdrop e estilos</span></div>
+</div></header>
+
+<section class="band"><div class="wrap"><p class="k">A dinâmica</p><h2>Da foto ao pôster em poucos minutos</h2><div class="steps" id="steps"></div></div></section>
+
+<section class="split wine ef"><div class="t"><p class="k" style="color:var(--l)">O efeito</p><h2>A IA põe a pessoa dentro do quadro.</h2><p>Rosto, roupa e pose do visitante. Pincelada, textura e luz de uma pintura a óleo feita para ele.</p></div>
+<div class="pair"><div class="c"><div><img src="img/chroma_h.jpg" alt="Foto no chroma"></div><small>A foto no chroma →</small></div><div class="o"><img src="img/oleoman.jpg" alt="Retrato a óleo"></div></div></section>
+
+<figure class="ad" style="margin:0;background:#111"><img src="img/adfam.jpg" alt="Antes e depois" style="height:auto"><figcaption><p class="k" style="color:var(--l)">Antes e depois</p><h2 style="font-size:clamp(24px,3vw,38px)">Qualquer formação vira obra. Até quatro pessoas no mesmo quadro.</h2></figcaption></figure>
+
+<section class="band wine en"><div class="wrap"><div class="pst"><img src="img/p1.jpg" alt="Pôster Horizonte"></div>
+<div><p class="k" style="color:var(--l)">A entrega</p><h2>Uma <em>obra</em>, não uma foto</h2><div style="margin-top:28px" id="li"></div></div></div></section>
+
+<section class="split"><div class="im"><img src="img/tubo.jpg" alt="Tela impressa e tubo Brevant"></div><div class="t"><p class="k">A embalagem</p><h2>Um tubo à altura da obra</h2><p style="color:var(--g)">A tela vem impressa em papel especial, pronta para emoldurar, enrolada num tubo vinho Brevant com tampas laranja e alça de cordão.</p></div></section>
+
+<section class="band dark bd"><div class="wrap"><div class="sq"><img src="img/backdrop.jpg" alt="Backdrop Retratos do Campo"></div><div><p class="k">Backdrop</p><h2>Painel quadrado com chamada</h2><p>Fica ao lado da TV da ativação, no lugar do painel curvo. Convida o visitante: vire obra de arte, tire sua foto aqui.</p></div></div></section>
+
+<section class="band"><div class="wrap"><p class="k">A coleção</p><h2>Cada visitante, uma obra única</h2><div class="col4" id="col"></div></div></section>
+
+<div id="ap"></div>
+
+<section class="band st2"><div class="wrap"><div class="big"><img src="img/oleo.jpg" alt="Família a óleo"></div>
+<div><p class="k">A proposta</p><h2>Pintura a óleo</h2><p style="color:var(--g)">Textura de espátula, cor quente e luz de fim de tarde. É a linguagem que transforma a foto em obra de arte colecionável.</p>
+<p class="k" style="color:var(--g);margin-top:32px">Outras linguagens possíveis</p><div class="mini"><figure><div><img src="img/grav.jpg" alt="Gravura"></div><figcaption>Gravura</figcaption></figure><figure><div><img src="img/col.jpg" alt="Colagem"></div><figcaption>Colagem</figcaption></figure></div></div></div></section>
+
+<section class="band st2 dark"><div class="wrap"><div class="big"><img src="img/fundo.jpg" alt="Fundo a óleo"></div>
+<div><p class="k">O fundo</p><h2>Um fundo só, assinatura da ativação</h2><p>Todos os visitantes recebem a obra sobre o mesmo campo dourado pintado a óleo. Quem vê o quadro sabe que é Brevant.</p>
+<p class="k" style="color:var(--l);margin-top:32px">Alternativas de fundo</p><div class="thumbs" id="th"></div></div></div></section>
+
+<section class="band"><div class="wrap"><p class="k">Sugestão</p><h2>Outras possibilidades de fundo</h2><p style="color:var(--g)">Caso a Brevant queira explorar outras linguagens, o mesmo visitante funciona em qualquer uma delas.</p><div class="sg" id="sg"></div></div></section>
+
+<footer class="band" style="padding-block:28px"><span><strong style="color:#fff">Brevant™ Sementes</strong> · Retratos do Campo · Feiras Agro 2027</span><img src="img/stap_feelings_branco.png" alt="Stap Feelings"></footer>
+
+<script>{
+const im=(s,a)=>`<img src="img/${s}.jpg" alt="${a}" loading="lazy">`,$=id=>document.getElementById(id);
+$('steps').innerHTML=[['chroma','Foto no chroma','Sozinho, em casal ou em família.'],['fundo','Escolha do fundo','O visitante escolhe o estilo no totem.'],['montagem','A IA monta a obra','Recorta e pinta, mantendo o rosto fiel.'],['p1','Pôster impresso','Assinado, numerado, pronto para levar.']].map(a=>`<figure><div class="ph">${im(a[0],a[1])}</div><figcaption><b>${a[1]}</b><span>${a[2]}</span></figcaption></figure>`).join('');
+$('li').innerHTML=[['Retrato pintado','Papel especial fosco, 30 × 40 cm, pronto para emoldurar.'],['Título e frase','Cada fundo tem nome e frase, como obra de galeria.'],['Assinatura','Nome, cidade e feira de quem posou.'],['No tubo Brevant','Sai enrolado no tubo da marca, fácil de levar pela feira.']].map(a=>`<div class="li"><b>${a[0]}</b><span>${a[1]}</span></div>`).join('');
+$('col').innerHTML=['p1','p2','p3','p4'].map(s=>`<div>${im(s,'Pôster da coleção')}</div>`).join('');
+$('ap').innerHTML=[['maos','No estande','Sai do stand no tubo Brevant','A tela vai enrolada no tubo da marca. Cada tubo circulando é mídia andando pela feira.','wine'],['parede','Na parede','A marca na sala do produtor','Em papel especial, pronto para emoldurar em casa. A Brevant fica na parede da família por anos.',''],['celular','Residual','Também no WhatsApp','A obra chega em alta no celular e vira post, status e foto de perfil.','dark']].map(a=>`<section class="split ${a[4]}"><div class="im">${im(a[0],a[2])}</div><div class="t"><p class="k">${a[1]}</p><h2>${a[2]}</h2><p${a[4]?'':' style="color:var(--g)"'}>${a[3]}</p></div></section>`).join('');
+$('th').innerHTML=['b1','b2','b3','b4','b5'].map(s=>`<div>${im(s,'Fundo alternativo')}</div>`).join('');
+$('sg').innerHTML=[['c1','Gravura'],['c2','Gravura · pôster título'],['c3','Colagem'],['c4','Colagem'],['c5','Gravura · casal']].map(a=>`<figure><div>${im(a[0],a[1])}</div><figcaption>${a[1]}</figcaption></figure>`).join('');
+}</script>
+</body></html>
