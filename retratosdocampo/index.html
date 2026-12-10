@@ -29,10 +29,11 @@ p{max-width:60ch}
 .hero h1{font-size:clamp(70px,12vw,176px);line-height:.86;margin-top:56px}
 .hero h1 em{font-family:'Crimson Text',serif;font-weight:600;color:#F7C9A6;display:block;letter-spacing:0}
 .hero .lead{font-size:clamp(19px,2vw,24px);color:var(--l);margin:26px 0 0}
-.dl{display:flex;align-items:center;gap:22px;flex-wrap:wrap;background:#fff;color:var(--v);border-radius:22px;padding:22px 26px;margin-top:44px;max-width:720px;box-shadow:0 30px 60px #0005}
-.dl a{display:inline-flex;align-items:center;gap:12px;background:var(--o);color:#fff;text-decoration:none;font-weight:900;font-size:22px;padding:20px 34px;border-radius:999px}
-.dl a:hover{background:#d4620f}.dl a:focus-visible{outline:3px solid var(--v);outline-offset:3px}
-.dl span{font-size:15px;color:var(--g)}.dl b{display:block;color:var(--v);font-size:18px}
+.dl{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:28px;margin-top:64px;padding:26px 0;border-top:1px solid #ffffff40;border-bottom:1px solid #ffffff40;max-width:860px;color:#fff;text-decoration:none;transition:border-color .3s}
+.dl .ic{width:56px;height:56px;border:1.5px solid #F7C9A6;border-radius:50%;display:grid;place-items:center;transition:background .3s}.dl .ic svg{width:20px;height:20px;stroke:#F7C9A6;transition:stroke .3s}
+.dl .tx small{display:block;font-size:13px;font-weight:700;color:#F7C9A6;letter-spacing:.04em}.dl .tx strong{display:block;font-size:clamp(20px,2vw,26px);font-weight:800;margin-top:2px}
+.dl .mt{font-size:14px;color:var(--l);text-align:right}
+.dl:hover .ic,.dl:focus-visible .ic{background:#F7C9A6}.dl:hover .ic svg{stroke:var(--v)}.dl:focus-visible{outline:2px solid #F7C9A6;outline-offset:6px}
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px;margin-top:40px}.steps figure{margin:0}.steps .ph{aspect-ratio:7/8}.steps figcaption{padding:16px 4px 0}.steps b{display:block;color:var(--v)}.steps span{font-size:15px;color:var(--g)}
 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}.split .t{padding:clamp(40px,6vw,96px) max(5vw,18px)}.split .im{aspect-ratio:4/5;height:100%}
 .ef .pair{display:flex;align-items:flex-end;gap:14px;padding:24px 24px 0 0}.ef .c{width:30%;flex:none}.ef .c div{aspect-ratio:3/4}.ef .c small{display:block;color:var(--l);font-size:14px;margin:8px 0 24px}.ef .o{flex:1;aspect-ratio:3/4}
@@ -49,7 +50,7 @@ p{max-width:60ch}
 .thumbs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-top:14px}.thumbs div{aspect-ratio:3/4}
 .sg{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:32px}.sg figure{margin:0}.sg div{aspect-ratio:3/4}.sg figcaption{font-size:14px;font-weight:700;color:var(--v);padding-top:8px}
 footer{background:var(--v);color:var(--l);font-size:15px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}footer img{height:26px;width:auto}
-@media(max-width:780px){.steps,.col4,.sg{grid-template-columns:repeat(2,minmax(0,1fr))}.split,.en .wrap,.bd .wrap,.st2 .wrap{grid-template-columns:1fr}.li{grid-template-columns:1fr}.dl a{font-size:19px}}
+@media(max-width:780px){.steps,.col4,.sg{grid-template-columns:repeat(2,minmax(0,1fr))}.split,.en .wrap,.bd .wrap,.st2 .wrap{grid-template-columns:1fr}.li{grid-template-columns:1fr}.dl{grid-template-columns:auto 1fr}.dl .mt{display:none}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body>
 
@@ -57,12 +58,12 @@ footer{background:var(--v);color:var(--l);font-size:15px;display:flex;justify-co
 <div class="logos"><img src="/retratosdocampo/img/logo_brevant_branco.svg" alt="Brevant Sementes"><img class="st" src="/retratosdocampo/img/stap_feelings_branco.png" alt="Stap Feelings"></div>
 <h1>Retratos<br>do <em>Campo</em></h1>
 <p class="lead">Ativação Brevant · Feiras Agro 2027. Cada visitante sai do estande com uma obra de arte de si mesmo.</p>
-<div class="dl"><a href="/retratosdocampo/Brevant_Retratos_do_Campo.pptx" download>↓ Baixar apresentação</a><span><b>PowerPoint · 14 slides</b>Dinâmica, entrega, backdrop e estilos</span></div>
+<a class="dl" href="/retratosdocampo/Brevant_Retratos_do_Campo.pptx" download><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v13M6 11l6 6 6-6M5 21h14"/></svg></span><span class="tx"><small>Apresentação completa</small><strong>Baixar a apresentação da ativação</strong></span><span class="mt">PowerPoint<br>14 slides · 26 MB</span></a>
 </div></header>
 
 <section class="band"><div class="wrap"><p class="k">A dinâmica</p><h2>Da foto ao pôster em poucos minutos</h2><div class="steps" id="steps"></div></div></section>
 
-<section class="split wine ef"><div class="t"><p class="k" style="color:var(--l)">O efeito</p><h2>A IA põe a pessoa dentro do quadro.</h2><p>Rosto, roupa e pose do visitante. Pincelada, textura e luz de uma pintura a óleo feita para ele.</p></div>
+<section class="split wine ef"><div class="t"><p class="k" style="color:var(--l)">O efeito</p><h2>A IA põe a pessoa dentro da obra.</h2><p>Rosto, roupa e pose do visitante. Pincelada, textura e luz de uma pintura a óleo feita para ele.</p></div>
 <div class="cmp" id="cmp"><img src="/retratosdocampo/img/oleoman.jpg" alt="Retrato a óleo"><div class="cb" id="cb"><img src="/retratosdocampo/img/chroma_alinhado.jpg" alt="Foto no chroma"></div><div class="hd" id="hd"><span>‹ ›</span></div><input type="range" min="0" max="100" value="50" id="rg" aria-label="Arraste para comparar foto e pintura"><b class="lb l">Foto no chroma</b><b class="lb r">Pintura a óleo</b></div></section>
 
 <figure class="ad" style="margin:0;background:#111"><img src="/retratosdocampo/img/adfam.jpg" alt="Antes e depois" style="height:auto"><figcaption><p class="k" style="color:var(--l)">Antes e depois</p><h2 style="font-size:clamp(24px,3vw,38px)">Qualquer formação vira obra. Até quatro pessoas no mesmo quadro.</h2></figcaption></figure>
